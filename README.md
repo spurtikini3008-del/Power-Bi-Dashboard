@@ -31,7 +31,7 @@ The dashboard is built using the 'Super Store Sales Dataset', which contains:
 - 📈 Monthly Sales Trend
 - 📉 Monthly Profit Trend
 - 👥 Sales by Customer Segment
-- 🎛️ Interactive Region Filter (Central, East, South, West)
+- 🎛️ Interactive Region Filter 
 
  🔍 Key Insights
 
